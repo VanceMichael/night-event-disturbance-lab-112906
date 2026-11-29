@@ -1,0 +1,29 @@
+[
+  {
+    "id": "reply-a",
+    "report": "issue-a",
+    "choice": "contact-a",
+    "from": "desk-1",
+    "verb": "submitted",
+    "observed": "21:28",
+    "reported": "21:29"
+  },
+  {
+    "id": "reply-b",
+    "report": "issue-a",
+    "choice": "contact-a",
+    "from": "desk-1",
+    "verb": "delivered",
+    "observed": "21:34",
+    "reported": "21:48"
+  },
+  {
+    "id": "reply-c",
+    "report": "issue-a",
+    "choice": "contact-b",
+    "from": "resident-a",
+    "verb": "acknowledged",
+    "observed": "22:08",
+    "reported": "22:08"
+  }
+]

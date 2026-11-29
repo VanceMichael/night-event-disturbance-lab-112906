@@ -12,5 +12,7 @@
 - `data/reports.json`。居民反馈与现场观察来自独立来源。字段为 `id`, `area`, `source`, `from`, `until`, `revision`, `kind`。
 - `data/receipts.json`。主办方报告实际活动与整改措施。字段为 `id`, `segment`, `at`, `kind`, `applied`。`segment` 引用 `segments` 的记录标识。
 - `data/contact-choices.json`。居民提交可用于某次回覆的渠道版本，locator 为合成引用。字段为 `id`, `resident`, `since`, `channel`, `locator`, `active`。
+- `data/observations.json`。复查员提交的地点、起止时间和实际观测的节目，可空表示尚不能归因。字段为 `id`, `report`, `segment`, `from`, `until`, `finding`, `at`。`report` 引用 `reports` 的记录标识。
+- `data/response-notes.json`。值班方和居民回传的联系动作，delivered 与 acknowledged 分别表示渠道送达和本人确认。字段为 `id`, `report`, `choice`, `from`, `verb`, `observed`, `reported`。`report` 引用 `reports` 的记录标识。`choice` 引用 `contact-choices` 的记录标识。
 
 `id` 是资料台记录标识。业务系统的编号和回执序号按各来源声明的范围解释。

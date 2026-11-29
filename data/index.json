@@ -54,5 +54,29 @@
       "locator": null,
       "active": null
     }
+  },
+  "observations": {
+    "description": "复查员提交的地点、起止时间和实际观测的节目，可空表示尚不能归因",
+    "fields": {
+      "id": null,
+      "report": "reports",
+      "segment": null,
+      "from": null,
+      "until": null,
+      "finding": null,
+      "at": null
+    }
+  },
+  "response-notes": {
+    "description": "值班方和居民回传的联系动作，delivered 与 acknowledged 分别表示渠道送达和本人确认",
+    "fields": {
+      "id": null,
+      "report": "reports",
+      "choice": "contact-choices",
+      "from": null,
+      "verb": null,
+      "observed": null,
+      "reported": null
+    }
   }
 }

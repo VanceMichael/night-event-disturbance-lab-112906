@@ -1,0 +1,29 @@
+[
+  {
+    "id": "observe-a",
+    "report": "survey-a",
+    "segment": null,
+    "from": "21:40",
+    "until": "21:55",
+    "finding": "source-unknown",
+    "at": "21:57"
+  },
+  {
+    "id": "observe-b",
+    "report": "survey-b",
+    "segment": "event-b",
+    "from": "21:40",
+    "until": "21:51",
+    "finding": "partial-attribution",
+    "at": "22:03"
+  },
+  {
+    "id": "measure-a",
+    "report": "survey-b",
+    "segment": "event-b",
+    "from": "21:50",
+    "until": "21:51",
+    "finding": "mitigation-observed",
+    "at": "22:05"
+  }
+]
