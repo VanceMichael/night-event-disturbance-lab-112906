@@ -1,0 +1,38 @@
+[
+  {
+    "id": "issue-a",
+    "area": "north",
+    "source": "resident-a",
+    "from": "21:17",
+    "until": "21:45",
+    "revision": 1,
+    "kind": "observed"
+  },
+  {
+    "id": "issue-b",
+    "area": "north",
+    "source": "resident-b",
+    "from": "21:31",
+    "until": "22:00",
+    "revision": 1,
+    "kind": "observed"
+  },
+  {
+    "id": "survey-a",
+    "area": "north",
+    "source": "inspector-1",
+    "from": "21:40",
+    "until": "21:55",
+    "revision": 1,
+    "kind": "unconfirmed"
+  },
+  {
+    "id": "survey-b",
+    "area": "north",
+    "source": "inspector-1",
+    "from": "21:40",
+    "until": "21:51",
+    "revision": 2,
+    "kind": "partial"
+  }
+]

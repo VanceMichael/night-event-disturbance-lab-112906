@@ -1,0 +1,26 @@
+[
+  {
+    "id": "contact-a",
+    "resident": "resident-a",
+    "since": "19:00",
+    "channel": "desk",
+    "locator": "recording-61",
+    "active": false
+  },
+  {
+    "id": "contact-b",
+    "resident": "resident-a",
+    "since": "21:35",
+    "channel": "sms",
+    "locator": "number-23",
+    "active": true
+  },
+  {
+    "id": "contact-c",
+    "resident": "resident-b",
+    "since": "20:00",
+    "channel": "desk",
+    "locator": "recording-79",
+    "active": true
+  }
+]

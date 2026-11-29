@@ -1,0 +1,26 @@
+[
+  {
+    "id": "rule-a",
+    "area": "north",
+    "from": "19:00",
+    "until": "22:00",
+    "capacity": 7,
+    "reserved": 2
+  },
+  {
+    "id": "rule-b",
+    "area": "north",
+    "from": "22:00",
+    "until": "23:00",
+    "capacity": 4,
+    "reserved": 1
+  },
+  {
+    "id": "rule-c",
+    "area": "south",
+    "from": "19:00",
+    "until": "23:00",
+    "capacity": 8,
+    "reserved": 2
+  }
+]

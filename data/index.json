@@ -1,0 +1,58 @@
+{
+  "limits": {
+    "description": "场地方公布组合权，单位为演练扰动等级额度",
+    "fields": {
+      "id": null,
+      "area": null,
+      "from": null,
+      "until": null,
+      "capacity": null,
+      "reserved": null
+    }
+  },
+  "segments": {
+    "description": "主办方对夜间段申报的实际影响区和所需等级",
+    "fields": {
+      "id": null,
+      "producer": null,
+      "area": null,
+      "from": null,
+      "until": null,
+      "intensity": null,
+      "kind": null
+    }
+  },
+  "reports": {
+    "description": "居民反馈与现场观察来自独立来源",
+    "fields": {
+      "id": null,
+      "area": null,
+      "source": null,
+      "from": null,
+      "until": null,
+      "revision": null,
+      "kind": null
+    }
+  },
+  "receipts": {
+    "description": "主办方报告实际活动与整改措施",
+    "fields": {
+      "id": null,
+      "segment": "segments",
+      "at": null,
+      "kind": null,
+      "applied": null
+    }
+  },
+  "contact-choices": {
+    "description": "居民提交可用于某次回覆的渠道版本，locator 为合成引用",
+    "fields": {
+      "id": null,
+      "resident": null,
+      "since": null,
+      "channel": null,
+      "locator": null,
+      "active": null
+    }
+  }
+}

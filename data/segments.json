@@ -1,0 +1,29 @@
+[
+  {
+    "id": "event-a",
+    "producer": "group-r",
+    "area": "north",
+    "from": "20:00",
+    "until": "21:30",
+    "intensity": 3,
+    "kind": "stage"
+  },
+  {
+    "id": "event-b",
+    "producer": "group-s",
+    "area": "north",
+    "from": "21:10",
+    "until": "22:10",
+    "intensity": 3,
+    "kind": "stage"
+  },
+  {
+    "id": "event-c",
+    "producer": "group-r",
+    "area": "south",
+    "from": "21:10",
+    "until": "22:00",
+    "intensity": 3,
+    "kind": "walk"
+  }
+]

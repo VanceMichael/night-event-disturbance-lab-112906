@@ -1,0 +1,23 @@
+[
+  {
+    "id": "live-a",
+    "segment": "event-a",
+    "at": "20:04",
+    "kind": "started",
+    "applied": true
+  },
+  {
+    "id": "live-b",
+    "segment": "event-b",
+    "at": "21:38",
+    "kind": "modified",
+    "applied": false
+  },
+  {
+    "id": "live-c",
+    "segment": "event-c",
+    "at": "21:12",
+    "kind": "started",
+    "applied": true
+  }
+]
